@@ -9,6 +9,18 @@
     "geom:bbox":"60.5092,41.60699,60.5092,41.60699",
     "geom:latitude":41.60699,
     "geom:longitude":60.5092,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Ustalar",
+    "gn:country_code":"UZ",
+    "gn:dem":99,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12152712,
+    "gn:latitude":41.60699,
+    "gn:longitude":60.5092,
+    "gn:modification_date":"2020-04-11",
+    "gn:name":"Ustalar",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680377 (Khorezm), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12152712: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12152712"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060298,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Ustalar",
     "wof:parent_id":85680377,
     "wof:placetype":"locality",

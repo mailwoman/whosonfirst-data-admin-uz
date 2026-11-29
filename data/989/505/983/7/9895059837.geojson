@@ -9,6 +9,18 @@
     "geom:bbox":"64.21706,40.04986,64.21706,40.04986",
     "geom:latitude":40.04986,
     "geom:longitude":64.21706,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Noogan",
+    "gn:country_code":"UZ",
+    "gn:dem":219,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12126397,
+    "gn:latitude":40.04986,
+    "gn:longitude":64.21706,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Noogan",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680373 (Bukhoro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12126397: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12126397"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059837,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Noogan",
     "wof:parent_id":85680373,
     "wof:placetype":"locality",

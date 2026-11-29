@@ -9,6 +9,18 @@
     "geom:bbox":"60.28548,41.95639,60.28548,41.95639",
     "geom:latitude":41.95639,
     "geom:longitude":60.28548,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Olchin",
+    "gn:country_code":"UZ",
+    "gn:dem":89,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12152644,
+    "gn:latitude":41.95639,
+    "gn:longitude":60.28548,
+    "gn:modification_date":"2020-04-11",
+    "gn:name":"Olchin",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680377 (Khorezm), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12152644: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12152644"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060261,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Olchin",
     "wof:parent_id":85680377,
     "wof:placetype":"locality",

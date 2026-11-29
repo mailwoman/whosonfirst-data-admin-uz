@@ -9,6 +9,18 @@
     "geom:bbox":"65.69582,40.0084,65.69582,40.0084",
     "geom:latitude":40.0084,
     "geom:longitude":65.69582,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Mirkent",
+    "gn:country_code":"UZ",
+    "gn:dem":406,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12127783,
+    "gn:latitude":40.0084,
+    "gn:longitude":65.69582,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Mirkent",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680389 (Samarkand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12127783: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12127783"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060057,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Mirkent",
     "wof:parent_id":85680389,
     "wof:placetype":"locality",

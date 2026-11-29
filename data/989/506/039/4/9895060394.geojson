@@ -9,6 +9,18 @@
     "geom:bbox":"68.77455,40.96963,68.77455,40.96963",
     "geom:latitude":40.96963,
     "geom:longitude":68.77455,
+    "gn:admin1_code":"14",
+    "gn:asciiname":"Birlik",
+    "gn:country_code":"UZ",
+    "gn:dem":276,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13433853,
+    "gn:latitude":40.96963,
+    "gn:longitude":68.77455,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Birlik",
+    "gn:timezone":"Asia/Tashkent",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680425 (Tashkent), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13433853: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13433853"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060394,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Birlik",
     "wof:parent_id":85680425,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"66.89498,39.78064,66.89498,39.78064",
     "geom:latitude":39.78064,
     "geom:longitude":66.89498,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Birinchi May",
+    "gn:country_code":"UZ",
+    "gn:dem":634,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12128089,
+    "gn:latitude":39.78064,
+    "gn:longitude":66.89498,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Birinchi May",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680389 (Samarkand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12128089: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12128089"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060192,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Birinchi May",
     "wof:parent_id":85680389,
     "wof:placetype":"locality",

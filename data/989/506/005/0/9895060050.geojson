@@ -9,6 +9,18 @@
     "geom:bbox":"68.58588,40.00473,68.58588,40.00473",
     "geom:latitude":40.00473,
     "geom:longitude":68.58588,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Ural",
+    "gn:country_code":"UZ",
+    "gn:dem":560,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12127340,
+    "gn:latitude":40.00473,
+    "gn:longitude":68.58588,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Ural",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680415 (Jizzakh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12127340: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12127340"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060050,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Ural",
     "wof:parent_id":85680415,
     "wof:placetype":"locality",

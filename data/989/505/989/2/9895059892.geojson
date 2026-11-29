@@ -9,6 +9,18 @@
     "geom:bbox":"68.13051,39.71303,68.13051,39.71303",
     "geom:latitude":39.71303,
     "geom:longitude":68.13051,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Muzbuloq",
+    "gn:country_code":"UZ",
+    "gn:dem":1526,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12126933,
+    "gn:latitude":39.71303,
+    "gn:longitude":68.13051,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Muzbuloq",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680415 (Jizzakh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12126933: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12126933"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059892,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Muzbuloq",
     "wof:parent_id":85680415,
     "wof:placetype":"locality",

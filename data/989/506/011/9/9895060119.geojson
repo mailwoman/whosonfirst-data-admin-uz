@@ -9,6 +9,18 @@
     "geom:bbox":"66.34968,39.81883,66.34968,39.81883",
     "geom:latitude":39.81883,
     "geom:longitude":66.34968,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Kattaqora",
+    "gn:country_code":"UZ",
+    "gn:dem":529,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12127930,
+    "gn:latitude":39.81883,
+    "gn:longitude":66.34968,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Kattaqora",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680389 (Samarkand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12127930: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12127930"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060119,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Kattaqora",
     "wof:parent_id":85680389,
     "wof:placetype":"locality",

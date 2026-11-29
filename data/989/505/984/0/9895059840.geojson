@@ -9,6 +9,18 @@
     "geom:bbox":"64.4462,40.01613,64.4462,40.01613",
     "geom:latitude":40.01613,
     "geom:longitude":64.4462,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Xumrion",
+    "gn:country_code":"UZ",
+    "gn:dem":235,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12126401,
+    "gn:latitude":40.01613,
+    "gn:longitude":64.4462,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Xumrion",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680373 (Bukhoro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12126401: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12126401"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059840,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Xumrion",
     "wof:parent_id":85680373,
     "wof:placetype":"locality",

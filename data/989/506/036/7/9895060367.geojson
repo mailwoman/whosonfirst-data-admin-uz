@@ -9,6 +9,18 @@
     "geom:bbox":"61.15344,41.27051,61.15344,41.27051",
     "geom:latitude":41.27051,
     "geom:longitude":61.15344,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Oqyop",
+    "gn:country_code":"UZ",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12153109,
+    "gn:latitude":41.27051,
+    "gn:longitude":61.15344,
+    "gn:modification_date":"2020-04-11",
+    "gn:name":"Oqyop",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680377 (Khorezm), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12153109: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12153109"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060367,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Oqyop",
     "wof:parent_id":85680377,
     "wof:placetype":"locality",

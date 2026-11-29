@@ -9,6 +9,18 @@
     "geom:bbox":"71.78953,40.48168,71.78953,40.48168",
     "geom:latitude":40.48168,
     "geom:longitude":71.78953,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Yakkatut",
+    "gn:country_code":"UZ",
+    "gn:dem":486,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13430142,
+    "gn:latitude":40.48168,
+    "gn:longitude":71.78953,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Yakkatut",
+    "gn:timezone":"Asia/Tashkent",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680407 (Ferghana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13430142: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13430142"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060382,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Yakkatut",
     "wof:parent_id":85680407,
     "wof:placetype":"locality",

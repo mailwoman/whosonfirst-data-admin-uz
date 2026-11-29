@@ -9,6 +9,18 @@
     "geom:bbox":"67.98087,40.57469,67.98087,40.57469",
     "geom:latitude":40.57469,
     "geom:longitude":67.98087,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Saritepa",
+    "gn:country_code":"UZ",
+    "gn:dem":271,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12127230,
+    "gn:latitude":40.57469,
+    "gn:longitude":67.98087,
+    "gn:modification_date":"2021-07-27",
+    "gn:name":"Saritepa",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680415 (Jizzakh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12127230: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12127230"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060011,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Saritepa",
     "wof:parent_id":85680415,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"71.74361,40.66139,71.74361,40.66139",
     "geom:latitude":40.66139,
     "geom:longitude":71.74361,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Yozyovon",
+    "gn:country_code":"UZ",
+    "gn:dem":429,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":1512319,
+    "gn:latitude":40.66139,
+    "gn:longitude":71.74361,
+    "gn:modification_date":"2015-09-06",
+    "gn:name":"Yozyovon",
+    "gn:timezone":"Asia/Tashkent",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680407 (Ferghana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1512319: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1512319"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059752,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Yozyovon",
     "wof:parent_id":85680407,
     "wof:placetype":"locality",

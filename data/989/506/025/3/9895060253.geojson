@@ -9,6 +9,18 @@
     "geom:bbox":"66.50193,40.04386,66.50193,40.04386",
     "geom:latitude":40.04386,
     "geom:longitude":66.50193,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Jonrohat",
+    "gn:country_code":"UZ",
+    "gn:dem":543,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12128194,
+    "gn:latitude":40.04386,
+    "gn:longitude":66.50193,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Jonrohat",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680389 (Samarkand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12128194: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12128194"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060253,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Jonrohat",
     "wof:parent_id":85680389,
     "wof:placetype":"locality",

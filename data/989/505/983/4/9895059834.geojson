@@ -9,6 +9,18 @@
     "geom:bbox":"64.44839,39.973,64.44839,39.973",
     "geom:latitude":39.973,
     "geom:longitude":64.44839,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Yangikent",
+    "gn:country_code":"UZ",
+    "gn:dem":229,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12126392,
+    "gn:latitude":39.973,
+    "gn:longitude":64.44839,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Yangikent",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680373 (Bukhoro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12126392: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12126392"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059834,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Yangikent",
     "wof:parent_id":85680373,
     "wof:placetype":"locality",

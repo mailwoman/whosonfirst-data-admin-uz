@@ -9,6 +9,18 @@
     "geom:bbox":"67.20819,39.81146,67.20819,39.81146",
     "geom:latitude":39.81146,
     "geom:longitude":67.20819,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Batbat",
+    "gn:country_code":"UZ",
+    "gn:dem":735,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12128133,
+    "gn:latitude":39.81146,
+    "gn:longitude":67.20819,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Batbat",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680389 (Samarkand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12128133: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12128133"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060216,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Batbat",
     "wof:parent_id":85680389,
     "wof:placetype":"locality",

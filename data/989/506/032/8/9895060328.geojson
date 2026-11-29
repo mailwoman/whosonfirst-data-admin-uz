@@ -9,6 +9,18 @@
     "geom:bbox":"60.6357,41.44342,60.6357,41.44342",
     "geom:latitude":41.44342,
     "geom:longitude":60.6357,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Kattakuch",
+    "gn:country_code":"UZ",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12153024,
+    "gn:latitude":41.44342,
+    "gn:longitude":60.6357,
+    "gn:modification_date":"2020-04-11",
+    "gn:name":"Kattakuch",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680377 (Khorezm), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12153024: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12153024"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060328,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Kattakuch",
     "wof:parent_id":85680377,
     "wof:placetype":"locality",

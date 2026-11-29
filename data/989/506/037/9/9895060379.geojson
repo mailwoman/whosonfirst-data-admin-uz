@@ -9,6 +9,18 @@
     "geom:bbox":"71.92832,41.03238,71.92832,41.03238",
     "geom:latitude":41.03238,
     "geom:longitude":71.92832,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Qurama",
+    "gn:country_code":"UZ",
+    "gn:dem":434,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13408518,
+    "gn:latitude":41.03238,
+    "gn:longitude":71.92832,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Qurama",
+    "gn:timezone":"Asia/Tashkent",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680411 (Namangan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13408518: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13408518"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060379,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Qurama",
     "wof:parent_id":85680411,
     "wof:placetype":"locality",

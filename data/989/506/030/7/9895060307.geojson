@@ -9,6 +9,18 @@
     "geom:bbox":"60.18308,41.5008,60.18308,41.5008",
     "geom:latitude":41.5008,
     "geom:longitude":60.18308,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Otashxalfa",
+    "gn:country_code":"UZ",
+    "gn:dem":92,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12152738,
+    "gn:latitude":41.5008,
+    "gn:longitude":60.18308,
+    "gn:modification_date":"2020-04-11",
+    "gn:name":"Otashxalfa",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680377 (Khorezm), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12152738: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12152738"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060307,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Otashxalfa",
     "wof:parent_id":85680377,
     "wof:placetype":"locality",
