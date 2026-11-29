@@ -9,6 +9,18 @@
     "geom:bbox":"71.01647,40.78292,71.01647,40.78292",
     "geom:latitude":40.78292,
     "geom:longitude":71.01647,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Uchuyli",
+    "gn:country_code":"UZ",
+    "gn:dem":371,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11621429,
+    "gn:latitude":40.78292,
+    "gn:longitude":71.01647,
+    "gn:modification_date":"2017-08-03",
+    "gn:name":"Uchuyli",
+    "gn:timezone":"Asia/Tashkent",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680411 (Namangan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11621429: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11621429"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059760,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Uchuyli",
     "wof:parent_id":85680411,
     "wof:placetype":"locality",

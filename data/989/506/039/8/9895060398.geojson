@@ -9,6 +9,18 @@
     "geom:bbox":"69.53733,41.24983,69.53733,41.24983",
     "geom:latitude":41.24983,
     "geom:longitude":69.53733,
+    "gn:admin1_code":"14",
+    "gn:asciiname":"Karakalpak",
+    "gn:country_code":"UZ",
+    "gn:dem":520,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13434256,
+    "gn:latitude":41.24983,
+    "gn:longitude":69.53733,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Karakalpak",
+    "gn:timezone":"Asia/Tashkent",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680425 (Tashkent), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13434256: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13434256"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060398,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Karakalpak",
     "wof:parent_id":85680425,
     "wof:placetype":"locality",

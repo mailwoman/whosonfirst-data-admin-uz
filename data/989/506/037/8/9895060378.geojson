@@ -9,6 +9,18 @@
     "geom:bbox":"70.73588,41.00534,70.73588,41.00534",
     "geom:latitude":41.00534,
     "geom:longitude":70.73588,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Oltinkon",
+    "gn:country_code":"UZ",
+    "gn:dem":1084,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13408380,
+    "gn:latitude":41.00534,
+    "gn:longitude":70.73588,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Oltinkon",
+    "gn:timezone":"Asia/Tashkent",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680411 (Namangan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13408380: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13408380"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060378,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Oltinkon",
     "wof:parent_id":85680411,
     "wof:placetype":"locality",

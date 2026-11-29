@@ -9,6 +9,18 @@
     "geom:bbox":"67.00051,40.12613,67.00051,40.12613",
     "geom:latitude":40.12613,
     "geom:longitude":67.00051,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Toshkamar",
+    "gn:country_code":"UZ",
+    "gn:dem":859,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12127018,
+    "gn:latitude":40.12613,
+    "gn:longitude":67.00051,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Toshkamar",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680415 (Jizzakh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12127018: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12127018"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059948,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Toshkamar",
     "wof:parent_id":85680415,
     "wof:placetype":"locality",

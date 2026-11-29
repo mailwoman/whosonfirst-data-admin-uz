@@ -9,6 +9,18 @@
     "geom:bbox":"66.70189,39.75526,66.70189,39.75526",
     "geom:latitude":39.75526,
     "geom:longitude":66.70189,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Qizilravot",
+    "gn:country_code":"UZ",
+    "gn:dem":617,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12127917,
+    "gn:latitude":39.75526,
+    "gn:longitude":66.70189,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Qizilravot",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680389 (Samarkand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12127917: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12127917"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060107,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Qizilravot",
     "wof:parent_id":85680389,
     "wof:placetype":"locality",

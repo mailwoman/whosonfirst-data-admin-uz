@@ -9,6 +9,18 @@
     "geom:bbox":"71.06818,39.90515,71.06818,39.90515",
     "geom:latitude":39.90515,
     "geom:longitude":71.06818,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Xushyor",
+    "gn:country_code":"UZ",
+    "gn:dem":1315,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1476410,
+    "gn:latitude":39.90515,
+    "gn:longitude":71.06818,
+    "gn:modification_date":"2012-09-07",
+    "gn:name":"Xushyor",
+    "gn:timezone":"Asia/Tashkent",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680407 (Ferghana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1476410: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1476410"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059751,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Xushyor",
     "wof:parent_id":85680407,
     "wof:placetype":"locality",

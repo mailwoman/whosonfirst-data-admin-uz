@@ -9,6 +9,18 @@
     "geom:bbox":"67.9166,40.62147,67.9166,40.62147",
     "geom:latitude":40.62147,
     "geom:longitude":67.9166,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Bunyodkor",
+    "gn:country_code":"UZ",
+    "gn:dem":265,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12127229,
+    "gn:latitude":40.62147,
+    "gn:longitude":67.9166,
+    "gn:modification_date":"2021-07-27",
+    "gn:name":"Bunyodkor",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680415 (Jizzakh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12127229: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12127229"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060010,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Bunyodkor",
     "wof:parent_id":85680415,
     "wof:placetype":"locality",

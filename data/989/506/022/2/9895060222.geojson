@@ -9,6 +9,18 @@
     "geom:bbox":"67.10525,39.76682,67.10525,39.76682",
     "geom:latitude":39.76682,
     "geom:longitude":67.10525,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Yomon Qangli",
+    "gn:country_code":"UZ",
+    "gn:dem":694,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12128151,
+    "gn:latitude":39.76682,
+    "gn:longitude":67.10525,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Yomon Qangli",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680389 (Samarkand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12128151: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12128151"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060222,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Yomon Qangli",
     "wof:parent_id":85680389,
     "wof:placetype":"locality",

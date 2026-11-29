@@ -9,6 +9,18 @@
     "geom:bbox":"67.86538,40.17765,67.86538,40.17765",
     "geom:latitude":40.17765,
     "geom:longitude":67.86538,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Qahramon",
+    "gn:country_code":"UZ",
+    "gn:dem":349,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12127281,
+    "gn:latitude":40.17765,
+    "gn:longitude":67.86538,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Qahramon",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680415 (Jizzakh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12127281: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12127281"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060039,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Qahramon",
     "wof:parent_id":85680415,
     "wof:placetype":"locality",

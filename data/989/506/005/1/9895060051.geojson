@@ -9,6 +9,18 @@
     "geom:bbox":"66.82483,41.11346,66.82483,41.11346",
     "geom:latitude":41.11346,
     "geom:longitude":66.82483,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Tushniyoz",
+    "gn:country_code":"UZ",
+    "gn:dem":259,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12127409,
+    "gn:latitude":41.11346,
+    "gn:longitude":66.82483,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Tushniyoz",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680415 (Jizzakh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12127409: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12127409"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060051,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Tushniyoz",
     "wof:parent_id":85680415,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"72.24029,40.77387,72.24029,40.77387",
     "geom:latitude":40.77387,
     "geom:longitude":72.24029,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Chek",
+    "gn:country_code":"UZ",
+    "gn:dem":451,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13433783,
+    "gn:latitude":40.77387,
+    "gn:longitude":72.24029,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Chek",
+    "gn:timezone":"Asia/Tashkent",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680401 (Andijon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13433783: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13433783"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060393,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Chek",
     "wof:parent_id":85680401,
     "wof:placetype":"locality",

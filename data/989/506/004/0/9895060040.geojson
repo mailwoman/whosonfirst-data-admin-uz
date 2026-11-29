@@ -9,6 +9,18 @@
     "geom:bbox":"67.76199,40.14659,67.76199,40.14659",
     "geom:latitude":40.14659,
     "geom:longitude":67.76199,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Jizzaxlik",
+    "gn:country_code":"UZ",
+    "gn:dem":345,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12127282,
+    "gn:latitude":40.14659,
+    "gn:longitude":67.76199,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Jizzaxlik",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680415 (Jizzakh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12127282: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12127282"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060040,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Jizzaxlik",
     "wof:parent_id":85680415,
     "wof:placetype":"locality",

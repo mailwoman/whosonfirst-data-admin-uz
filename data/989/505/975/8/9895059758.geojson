@@ -9,6 +9,18 @@
     "geom:bbox":"68.983,40.73312,68.983,40.73312",
     "geom:latitude":40.73312,
     "geom:longitude":68.983,
+    "gn:admin1_code":"14",
+    "gn:asciiname":"Shohruhiya",
+    "gn:country_code":"UZ",
+    "gn:dem":293,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11241900,
+    "gn:latitude":40.73312,
+    "gn:longitude":68.983,
+    "gn:modification_date":"2016-09-10",
+    "gn:name":"Shohruhiya",
+    "gn:timezone":"Asia/Tashkent",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680425 (Tashkent), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11241900: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11241900"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059758,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Shohruhiya",
     "wof:parent_id":85680425,
     "wof:placetype":"locality",

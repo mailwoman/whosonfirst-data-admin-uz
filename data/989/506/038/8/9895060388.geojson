@@ -9,6 +9,18 @@
     "geom:bbox":"72.08199,40.68688,72.08199,40.68688",
     "geom:latitude":40.68688,
     "geom:longitude":72.08199,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Yuziya",
+    "gn:country_code":"UZ",
+    "gn:dem":453,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13431343,
+    "gn:latitude":40.68688,
+    "gn:longitude":72.08199,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Yuziya",
+    "gn:timezone":"Asia/Tashkent",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680401 (Andijon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13431343: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13431343"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060388,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Yuziya",
     "wof:parent_id":85680401,
     "wof:placetype":"locality",

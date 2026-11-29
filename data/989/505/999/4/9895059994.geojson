@@ -9,6 +9,18 @@
     "geom:bbox":"67.46187,39.9433,67.46187,39.9433",
     "geom:latitude":39.9433,
     "geom:longitude":67.46187,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Lalmikor",
+    "gn:country_code":"UZ",
+    "gn:dem":726,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12127138,
+    "gn:latitude":39.9433,
+    "gn:longitude":67.46187,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Lalmikor",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680415 (Jizzakh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12127138: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12127138"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059994,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Lalmikor",
     "wof:parent_id":85680415,
     "wof:placetype":"locality",

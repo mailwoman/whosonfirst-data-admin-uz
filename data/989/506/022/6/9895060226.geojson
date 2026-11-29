@@ -9,6 +9,18 @@
     "geom:bbox":"67.45886,39.78084,67.45886,39.78084",
     "geom:latitude":39.78084,
     "geom:longitude":67.45886,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Barlos",
+    "gn:country_code":"UZ",
+    "gn:dem":801,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12128156,
+    "gn:latitude":39.78084,
+    "gn:longitude":67.45886,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Barlos",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680415 (Jizzakh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12128156: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12128156"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060226,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Barlos",
     "wof:parent_id":85680415,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"68.1078,39.90054,68.1078,39.90054",
     "geom:latitude":39.90054,
     "geom:longitude":68.1078,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Beshbuloq",
+    "gn:country_code":"UZ",
+    "gn:dem":708,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12126883,
+    "gn:latitude":39.90054,
+    "gn:longitude":68.1078,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Beshbuloq",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680415 (Jizzakh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12126883: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12126883"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059878,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Beshbuloq",
     "wof:parent_id":85680415,
     "wof:placetype":"locality",

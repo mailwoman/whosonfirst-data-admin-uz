@@ -9,6 +9,18 @@
     "geom:bbox":"68.79664,39.92065,68.79664,39.92065",
     "geom:latitude":39.92065,
     "geom:longitude":68.79664,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Puchugay",
+    "gn:country_code":"UZ",
+    "gn:dem":954,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12126822,
+    "gn:latitude":39.92065,
+    "gn:longitude":68.79664,
+    "gn:modification_date":"2021-07-27",
+    "gn:name":"Puchugay",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680415 (Jizzakh), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12126822: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12126822"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092567,
-    "wof:lastmodified":1795746186,
+    "wof:lastmodified":1795933234,
     "wof:name":"Puchugay",
     "wof:parent_id":85680415,
     "wof:placetype":"locality",

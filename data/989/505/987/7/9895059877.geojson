@@ -9,6 +9,18 @@
     "geom:bbox":"67.54744,39.61225,67.54744,39.61225",
     "geom:latitude":39.61225,
     "geom:longitude":67.54744,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Madaniyat",
+    "gn:country_code":"UZ",
+    "gn:dem":1264,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12126776,
+    "gn:latitude":39.61225,
+    "gn:longitude":67.54744,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Madaniyat",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680415 (Jizzakh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12126776: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12126776"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059877,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Madaniyat",
     "wof:parent_id":85680415,
     "wof:placetype":"locality",

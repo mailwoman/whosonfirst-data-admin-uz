@@ -9,6 +9,18 @@
     "geom:bbox":"66.3611,40.53401,66.3611,40.53401",
     "geom:latitude":40.53401,
     "geom:longitude":66.3611,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Saribuloq",
+    "gn:country_code":"UZ",
+    "gn:dem":865,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12127814,
+    "gn:latitude":40.53401,
+    "gn:longitude":66.3611,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Saribuloq",
+    "gn:timezone":"Asia/Samarkand",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680389 (Samarkand), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12127814: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12127814"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060071,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Saribuloq",
     "wof:parent_id":85680389,
     "wof:placetype":"locality",

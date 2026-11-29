@@ -9,6 +9,18 @@
     "geom:bbox":"70.68284,40.39276,70.68284,40.39276",
     "geom:latitude":40.39276,
     "geom:longitude":70.68284,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Qashqar",
+    "gn:country_code":"UZ",
+    "gn:dem":389,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13428175,
+    "gn:latitude":40.39276,
+    "gn:longitude":70.68284,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Qashqar",
+    "gn:timezone":"Asia/Tashkent",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680407 (Ferghana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13428175: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13428175"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060381,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Qashqar",
     "wof:parent_id":85680407,
     "wof:placetype":"locality",

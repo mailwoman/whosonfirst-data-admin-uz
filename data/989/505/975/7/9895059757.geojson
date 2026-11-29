@@ -9,6 +9,18 @@
     "geom:bbox":"71.90596,40.77614,71.90596,40.77614",
     "geom:latitude":40.77614,
     "geom:longitude":71.90596,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Qizil Yulduz",
+    "gn:country_code":"UZ",
+    "gn:dem":427,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11105001,
+    "gn:latitude":40.77614,
+    "gn:longitude":71.90596,
+    "gn:modification_date":"2016-04-12",
+    "gn:name":"Qizil Yulduz",
+    "gn:timezone":"Asia/Tashkent",
     "iso:country":"UZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680401 (Andijon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11105001: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11105001"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059757,
-    "wof:lastmodified":1795735027,
+    "wof:lastmodified":1795933234,
     "wof:name":"Qizil Yulduz",
     "wof:parent_id":85680401,
     "wof:placetype":"locality",
